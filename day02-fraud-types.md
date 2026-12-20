@@ -23,3 +23,10 @@ Clue in data: money in and out within hours, often to many other accounts.
 ## 6. AI-powered fraud
 What it is: criminals use AI to create fake documents, fake ID photos, or fake accounts.
 Clue in data: ID images that look too perfect, or many profiles with very similar AI-written text.
+
+
+## Feature ideas for my Day 1 card data
+1. Tiny test charge: flag transactions under $2, because fraudsters test stolen cards with small amounts first.
+2. Night-time spending: turn Time into hour of day, because fraud often happens while the owner is asleep.
+3. Big amount at night (my idea): flag large transactions made late at night, combining amount and time.
+4. Big charge right after a tiny one: a test charge followed quickly by a large purchase.
