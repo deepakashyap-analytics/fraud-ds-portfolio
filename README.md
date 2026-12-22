@@ -13,3 +13,4 @@ Self-study toward an entry-level fraud/risk data scientist role.
 - Day 1: EDA and baseline on credit card fraud data
 - Day 2: Fraud types and how each one shows up in data
 - Day 3: Fraud metrics (precision, recall at a fixed alert rate, cost) in metrics.py
+- Day 4: Compared class weights, undersampling and SMOTE for rare fraud
