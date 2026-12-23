@@ -1,7 +1,7 @@
 # Fraud Data Science Portfolio
-Self-study toward an entry-level fraud/risk data scientist role.
+Hands-on fraud detection work on credit card transaction data: exploratory analysis, fraud metrics, class imbalance handling, and time-based model validation.
 
-## Skill tracks
+## Roadmap
 1. Fraud fundamentals and imbalanced data
 2. SQL and PySpark at scale
 3. Gradient boosting and clean, tested code
@@ -9,7 +9,7 @@ Self-study toward an entry-level fraud/risk data scientist role.
 5. LLM fine-tuning and evaluation
 6. Agentic AI for investigations and monitoring
 
-## Log
+## Completed Work
 - Day 1: EDA and baseline on credit card fraud data
 - Day 2: Fraud types and how each one shows up in data
 - Day 3: Fraud metrics (precision, recall at a fixed alert rate, cost) in metrics.py
